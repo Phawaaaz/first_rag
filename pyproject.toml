@@ -1,0 +1,23 @@
+[project]
+name = "first-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "phawaaaz", email = "phawaazakin@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "jupyter>=1.1.1",
+    "minsearch>=0.0.8",
+    "openai>=2.48.0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+first-rag = "first_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
